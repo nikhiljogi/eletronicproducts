@@ -1,0 +1,5 @@
+<odoo>
+    <record id="group_electronic_manager" model="res.groups">
+        <field name="name">Electronic Product Manager</field>
+    </record>
+</odoo>

@@ -1,0 +1,18 @@
+<odoo>
+    <record id="electronic_product_1" model="electronic.product">
+        <field name="name">iPhone 15</field>
+        <field name="product_code">IP15</field>
+        <field name="category">mobile</field>
+        <field name="price">79999</field>
+        <field name="stock_qty">10</field>
+    </record>
+
+    <record id="electronic_product_2" model="electronic.product">
+        <field name="name">Dell XPS 13</field>
+        <field name="product_code">DX13</field>
+        <field name="category">laptop</field>
+        <field name="price">99999</field>
+        <field name="stock_qty">5</field>
+    </record>
+
+</odoo>
